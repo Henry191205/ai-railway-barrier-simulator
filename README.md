@@ -12,7 +12,7 @@ A safety-first browser simulation of a multi-sensor railway crossing controller.
 ## Run locally
 
 ```bash
-python3 -m http.server 4181
+npm start
 ```
 
 Open `http://localhost:4181`.
